@@ -5,21 +5,21 @@
 class OhMyAgenticCoder < Formula
   desc "Sandboxed agent-coding facade with keychain-backed secrets."
   homepage "https://github.com/TNG/oh-my-agentic-coder"
-  version "0.13.1"
+  version "0.14.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.13.1/oh-my-agentic-coder_0.13.1_macOS_x86_64.tar.gz"
-      sha256 "b6759c6729967fe42143277f5708ba831340c9998f22d3b13e0dca270227ea07"
+      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.14.0/oh-my-agentic-coder_0.14.0_macOS_x86_64.tar.gz"
+      sha256 "d64e472821036d6e9b6371c5f4746d3545371917c33cac243a6e4e606fa32cc5"
 
       define_method(:install) do
         bin.install "omac"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.13.1/oh-my-agentic-coder_0.13.1_macOS_arm64.tar.gz"
-      sha256 "a5e29f51b8b5e4d2bcdbe98baabf41b41402cd4f964c4891f41b9d16a931f104"
+      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.14.0/oh-my-agentic-coder_0.14.0_macOS_arm64.tar.gz"
+      sha256 "0baf31a4fdb9fde46c00db2077fd2862dd24ed5f8274e0513048deeb7a86b7a3"
 
       define_method(:install) do
         bin.install "omac"
@@ -29,15 +29,15 @@ class OhMyAgenticCoder < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.13.1/oh-my-agentic-coder_0.13.1_linux_x86_64.tar.gz"
-      sha256 "2488b61c76edd9af4e07af3074bdd1d934ae1fb2e41b2cf6573e13cf4b1f26ff"
+      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.14.0/oh-my-agentic-coder_0.14.0_linux_x86_64.tar.gz"
+      sha256 "ba74fdc5ddd419cd134922abe2704661f59eea14a44b8508eb3efc867248dd45"
       define_method(:install) do
         bin.install "omac"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.13.1/oh-my-agentic-coder_0.13.1_linux_arm64.tar.gz"
-      sha256 "3fab0733dc4f038378d95dda0d4c9cd518aabee4111bea3ef9a884e9b8a35aed"
+      url "https://github.com/TNG/oh-my-agentic-coder/releases/download/v0.14.0/oh-my-agentic-coder_0.14.0_linux_arm64.tar.gz"
+      sha256 "c29c3d69481e03ba1da8208c95990f7acd1eaba8fe4408a8788f01d09c0b9d0c"
       define_method(:install) do
         bin.install "omac"
       end
